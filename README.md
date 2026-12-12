@@ -1,3 +1,19 @@
+# Irrationality of Apéry’s constant
+
+## Original statement
+
+The number $\zeta(3)$ is irrational.
+
+## Source or original work
+
+Roger Apéry, Astérisque 61 (1979), pages 11–13.
+
+## Definitions and assumptions
+
+$\zeta$ is the Riemann zeta function. The value is real and given by $\sum_{m=1}^\infty m^{-3}$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
