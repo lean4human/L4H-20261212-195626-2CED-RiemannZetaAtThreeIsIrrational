@@ -9,5 +9,33 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-195626-2CED-RiemannZetaAtThreeIsIrrational",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "The number $\\zeta(3)$ is irrational.",
+          "title": "Irrationality of Apéry’s constant",
+          "value": "This target decides whether the specific value at three is rational."
+        },
+        "zh": {
+          "statement": "$\\zeta(3)$ 是无理数。",
+          "title": "阿佩里常数的无理性",
+          "value": "该命题可独立判定三处的取值是否为有理数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Roger Apéry"
+        ],
+        "locator": "Astérisque 61 (1979), pp. 11–13, proof of irrationality at three",
+        "path": "README.md",
+        "prior_credit": "Roger Apéry announced the proof in 1978 and published it in 1979.",
+        "revision": "dac5b01b4935371732a7b559d948be5662493ab4",
+        "sha256": "9d33b57f4d8604e7da01d82238a60d743560f0425f81f4e4c7afc16cf62726f7"
+      },
+      "state": "preparing",
+      "target_digest": "ab6e1f8417128e84cda2f987325717cf5984e0b77f6eed85a010036145397032"
+    }
+  }
 }
