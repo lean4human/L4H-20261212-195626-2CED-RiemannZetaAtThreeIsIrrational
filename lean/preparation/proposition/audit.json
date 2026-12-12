@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The index shift n + 1 starts the sum at one and keeps each denominator positive.",
+      "clause": "real-zeta-value",
+      "conclusion": "The complex equality holds exactly when x is the real reciprocal-cube sum, because the embedding of the reals into the complex numbers is injective.",
+      "definitions": "At s = 3 the convergent Dirichlet series has summands 1/(n + 1)³ for natural indices n starting at zero. The embedding of real numbers into complex numbers preserves each summand and the sum, so the resulting complex value is the image of the real sum.",
+      "dependencies": "The identification uses Mathlib's zeta_eq_tsum_one_div_nat_add_one_cpow at three, the equality between complex powers and ordinary powers at natural exponents, and preservation of convergent series under the real-to-complex embedding.",
+      "hypotheses": "The Dirichlet-series identity requires the real part of its argument to exceed one, which holds at three. The real p-series converges because its exponent is three.",
+      "nonvacuity": "The convergent series defines a real number whose complex image is riemannZeta at three, so the equality has one real solution.",
+      "quantifiers": "The equality refers to the real witness x bound by the enclosing existential quantifier, and the series sums over every positive integer.",
+      "scope_and_credit": "The term at the fixed input three identifies the value used in Apéry's argument on printed page 13, which explicitly refers to the reciprocal-cube series.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The argument three satisfies the Dirichlet-series convergence condition and lies away from the zeta pole at one. The rationality test ranges over all rationals, including zero.",
+      "clause": "irrationality-at-three",
+      "conclusion": "If the real series sum is irrational, it supplies the required witness. Conversely, any witness has the same complex image as the series sum, so the two reals are equal and the series sum is irrational.",
+      "definitions": "Irrational x means that x lies outside the range of the canonical map from the rationals to the reals. The equality transports that property to the real value represented by riemannZeta at three.",
+      "dependencies": "The two implications use the series identification and the injectivity of the real-to-complex embedding. The pinned Formal Conjectures declaration irrational_three uses the same existential statement with inferred casts, and its body consists of sorry.",
+      "hypotheses": "The complete proposition has no external assumptions. The equality in its conjunction identifies the witness and the other conjunct asserts its irrationality.",
+      "nonvacuity": "The equality alone has the real series sum as its unique solution. The irrationality conjunct makes the existential assertion precisely a claim about that fixed number.",
+      "quantifiers": "The target asks for one real witness at the fixed input three. Irrationality of that witness excludes equality with the real image of every rational number.",
+      "scope_and_credit": "Apéry supplied the written proof for the single value at three. The review concerns irrationality of that value, while the title, article locator, and written-proof metadata credit Apéry for the mathematical proof.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1881b4fd2bd9dfd0e50bbdf938d3a274ae3c0efdff5446f63448c97408b1e5d7",
+  "repository": "lean4human/L4H-20261212-195626-2CED-RiemannZetaAtThreeIsIrrational",
+  "reviewer_operation": "site-review-aHaPt2ToU0jsrBZSBYQxoVJimxTr9TUZbpP3k5Pq38o",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Roger Apéry's Irrationalité de ζ(2) et ζ(3), in Journées Arithmétiques de Luminy, Astérisque 61 (1979), pp. 11–13, proves irrationality of the sum of the reciprocals of the positive cubes. On printed page 13, the reciprocal-cube series identifies the value, and the denominator bound and recurrence give the constants e³ and 17 + 12√2. Since 17 + 12√2 exceeds e³, the irrationality criterion on printed page 11 applies to that value. Zudilin's Arithmetic of linear forms involving odd zeta values, p. 251, corroborates Apéry's 1978 announcement. The frozen English and Chinese statements assert irrationality at the single input three, and both give the same convergent real series as the definition of the value. The complex equality fixes the real witness to be that series sum, so the mathematical content of the source is preserved in both directions.",
+  "source_digest": "81575259d09fc6ff7b6f7effbcd3848a4aa189296ebe466aa32aaea3ee15c4c4",
+  "target_id": "proposition"
+}
