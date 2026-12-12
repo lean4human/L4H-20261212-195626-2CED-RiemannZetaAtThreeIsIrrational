@@ -31,8 +31,8 @@
         "locator": "Astérisque 61 (1979), pp. 11–13, proof of irrationality at three",
         "path": "README.md",
         "prior_credit": "Roger Apéry announced the proof in 1978 and published it in 1979.",
-        "revision": "dac5b01b4935371732a7b559d948be5662493ab4",
-        "sha256": "9d33b57f4d8604e7da01d82238a60d743560f0425f81f4e4c7afc16cf62726f7"
+        "revision": "8da65a0b88b886a653b2fb4813fc0d9e9c3737c0",
+        "sha256": "81575259d09fc6ff7b6f7effbcd3848a4aa189296ebe466aa32aaea3ee15c4c4"
       },
       "state": "preparing",
       "target_digest": "ab6e1f8417128e84cda2f987325717cf5984e0b77f6eed85a010036145397032"
