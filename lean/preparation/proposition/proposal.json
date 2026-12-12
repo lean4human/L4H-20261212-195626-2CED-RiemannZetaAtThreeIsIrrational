@@ -1,0 +1,81 @@
+{
+  "clauses": [
+    {
+      "excerpt": "$\\zeta$ is the Riemann zeta function. The value is real and given by $\\sum_{m=1}^\\infty m^{-3}$.",
+      "id": "real-zeta-value",
+      "lean_fragment": "riemannZeta (3 : ℂ) = (x : ℂ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The number $\\zeta(3)$ is irrational.",
+      "id": "irrationality-at-three",
+      "lean_fragment": "∃ x : ℝ, Irrational x ∧ riemannZeta (3 : ℂ) = (x : ℂ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-8da65a0b88b886a653b2fb4813fc0d9e9c3737c0",
+  "reading": {
+    "en": {
+      "contribution": "The frozen Lean statement gives the precise real-valued meaning of the theorem by asking for an irrational real number whose complex image is the zeta value at three.",
+      "credit": "Roger Apéry announced the proof in 1978 and published it in Astérisque in 1979. The Formal Conjectures Authors recorded the corresponding proposition in Lean.",
+      "motivation": "The sum of the reciprocals of positive cubes is a familiar convergent series. Apéry’s theorem answers whether its exact value can be written as a ratio of integers.",
+      "statement": "The number $\\zeta(3)$ is irrational.",
+      "title": "Irrationality of Apéry’s constant"
+    },
+    "zh": {
+      "contribution": "冻结的 Lean 命题明确了定理中的实数含义。它断言存在一个无理实数，把它嵌入复数后恰好等于黎曼 ζ 函数在三处的值。",
+      "credit": "罗歇·阿佩里于 1978 年宣布证明，并于 1979 年在 Astérisque 发表。形式化猜想项目的作者用 Lean 记录了相应命题。",
+      "motivation": "正整数立方的倒数之和是一个收敛级数。阿佩里定理回答了这个和值能否写成两个整数之比。",
+      "statement": "$\\zeta(3)$ 是无理数。",
+      "title": "阿佩里常数的无理性"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-195626-2CED-RiemannZetaAtThreeIsIrrational",
+  "review_scope": {
+    "boundary_cases": "The series begins at the positive integer one and converges by the p-series test with exponent three. Its index can also be written as n + 1 with n a natural number starting at zero.",
+    "correspondence": {
+      "conclusion": "The target asserts that an irrational real number maps to the complex zeta value at three. The series identity and injectivity of the embedding make this equivalent to irrationality of S.",
+      "correspondence": "If S is irrational, S witnesses the existential statement. If the existential statement holds, injectivity makes its witness equal to S, so S is irrational.",
+      "definitions": "The sum of the reciprocals of the cubes of the positive integers converges to a real number S. At the complex argument three, Mathlib's Riemann zeta function equals the image of S under the real-to-complex embedding. Irrational means that S lies outside the image of the rationals in the reals.",
+      "hypotheses": "The target is a closed proposition. The convergence condition for the Dirichlet series holds because the real part of three is greater than one.",
+      "reviewer": "site-review-aHaPt2ToU0jsrBZSBYQxoVJimxTr9TUZbpP3k5Pq38o",
+      "scope": "The English and Chinese titles and statements identify Apéry's constant and assert its irrationality at the single input three.",
+      "source_statement": "Roger Apéry proves that the real value of the Riemann zeta function at three is irrational in Astérisque 61 (1979), pp. 11–13."
+    },
+    "dependencies": "The equivalence uses the Dirichlet-series identity in zeta_eq_tsum_one_div_nat_add_one_cpow at s = 3, convergence of the real reciprocal-cube series, the real-to-complex embedding, and the definition of Irrational. The mathlib definitions and series lemma were checked at 0df444a360eaa60ab8c11dca51a86af692955474, the dependency revision pinned by the cited Formal Conjectures source.",
+    "domains": "The zeta argument and the equality are complex, the witness is real, and the rational numbers enter through their canonical embedding into the reals.",
+    "nonvacuity": "The convergent real series supplies a value whose complex image is the zeta value at three. Injectivity forces this value to be the unique candidate witness.",
+    "preparer": "site-publication-8da65a0b88b886a653b2fb4813fc0d9e9c3737c0",
+    "reviewer": "site-review-aHaPt2ToU0jsrBZSBYQxoVJimxTr9TUZbpP3k5Pq38o",
+    "source_sha256": "81575259d09fc6ff7b6f7effbcd3848a4aa189296ebe466aa32aaea3ee15c4c4",
+    "target_digest": "ab6e1f8417128e84cda2f987325717cf5984e0b77f6eed85a010036145397032"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Roger Apéry"
+    ],
+    "locator": "Astérisque 61 (1979), pp. 11–13, proof of irrationality at three",
+    "path": "README.md",
+    "prior_credit": "Roger Apéry announced the proof in 1978 and published it in 1979.",
+    "revision": "8da65a0b88b886a653b2fb4813fc0d9e9c3737c0",
+    "sha256": "81575259d09fc6ff7b6f7effbcd3848a4aa189296ebe466aa32aaea3ee15c4c4"
+  },
+  "source_digest": "81575259d09fc6ff7b6f7effbcd3848a4aa189296ebe466aa32aaea3ee15c4c4",
+  "sources": {
+    "README.md": {
+      "sha256": "81575259d09fc6ff7b6f7effbcd3848a4aa189296ebe466aa32aaea3ee15c4c4"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∃ x : ℝ, Irrational x ∧ riemannZeta (3 : ℂ) = (x : ℂ)\n)\n",
+    "state": "preparing",
+    "target_digest": "ab6e1f8417128e84cda2f987325717cf5984e0b77f6eed85a010036145397032"
+  },
+  "target_id": "proposition"
+}

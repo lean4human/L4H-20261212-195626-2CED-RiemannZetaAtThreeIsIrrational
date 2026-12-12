@@ -24,6 +24,30 @@
           "value": "该命题可独立判定三处的取值是否为有理数。"
         }
       },
+      "review": {
+        "boundary_cases": "The series begins at the positive integer one and converges by the p-series test with exponent three. Its index can also be written as n + 1 with n a natural number starting at zero.",
+        "correspondence": {
+          "conclusion": "The target asserts that an irrational real number maps to the complex zeta value at three. The series identity and injectivity of the embedding make this equivalent to irrationality of S.",
+          "correspondence": "If S is irrational, S witnesses the existential statement. If the existential statement holds, injectivity makes its witness equal to S, so S is irrational.",
+          "definitions": "The sum of the reciprocals of the cubes of the positive integers converges to a real number S. At the complex argument three, Mathlib's Riemann zeta function equals the image of S under the real-to-complex embedding. Irrational means that S lies outside the image of the rationals in the reals.",
+          "hypotheses": "The target is a closed proposition. The convergence condition for the Dirichlet series holds because the real part of three is greater than one.",
+          "reviewer": "site-review-aHaPt2ToU0jsrBZSBYQxoVJimxTr9TUZbpP3k5Pq38o",
+          "scope": "The English and Chinese titles and statements identify Apéry's constant and assert its irrationality at the single input three.",
+          "source_statement": "Roger Apéry proves that the real value of the Riemann zeta function at three is irrational in Astérisque 61 (1979), pp. 11–13."
+        },
+        "dependencies": "The equivalence uses the Dirichlet-series identity in zeta_eq_tsum_one_div_nat_add_one_cpow at s = 3, convergence of the real reciprocal-cube series, the real-to-complex embedding, and the definition of Irrational. The mathlib definitions and series lemma were checked at 0df444a360eaa60ab8c11dca51a86af692955474, the dependency revision pinned by the cited Formal Conjectures source.",
+        "domains": "The zeta argument and the equality are complex, the witness is real, and the rational numbers enter through their canonical embedding into the reals.",
+        "evidence": {
+          "audit_sha256": "d3862d4d32e2cc317b15cf50795215a32c0eae1beae80c59babf1541375568b1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1881b4fd2bd9dfd0e50bbdf938d3a274ae3c0efdff5446f63448c97408b1e5d7"
+        },
+        "nonvacuity": "The convergent real series supplies a value whose complex image is the zeta value at three. Injectivity forces this value to be the unique candidate witness.",
+        "preparer": "site-publication-8da65a0b88b886a653b2fb4813fc0d9e9c3737c0",
+        "reviewer": "site-review-aHaPt2ToU0jsrBZSBYQxoVJimxTr9TUZbpP3k5Pq38o",
+        "source_sha256": "81575259d09fc6ff7b6f7effbcd3848a4aa189296ebe466aa32aaea3ee15c4c4",
+        "target_digest": "ab6e1f8417128e84cda2f987325717cf5984e0b77f6eed85a010036145397032"
+      },
       "source": {
         "authors": [
           "Roger Apéry"
@@ -34,7 +58,7 @@
         "revision": "8da65a0b88b886a653b2fb4813fc0d9e9c3737c0",
         "sha256": "81575259d09fc6ff7b6f7effbcd3848a4aa189296ebe466aa32aaea3ee15c4c4"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ab6e1f8417128e84cda2f987325717cf5984e0b77f6eed85a010036145397032"
     }
   }
